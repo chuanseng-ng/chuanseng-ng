@@ -11,7 +11,7 @@
   - Claude AI assisted CPU + GPU-lite SoC design<br>
   - HW analog/digital design AI agent suite
   - HW knowledge graph
-
+- ![HDL-tools organization](https://github.com/hdl-tools)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/csng95) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cng043@e.ntu.edu.sg) 
