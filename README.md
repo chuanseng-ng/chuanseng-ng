@@ -30,7 +30,7 @@ I maintain [**hdl-tools**](https://github.com/hdl-tools), a set of open-source t
 
 [Finance_Track_Web](https://github.com/chuanseng-ng/Finance_Track_Web) ·
 [local-portfolio-tracker](https://github.com/chuanseng-ng/local-portfolio-tracker) ·
-[pass-tracker](https://github.com/chuanseng-ng/pass-tracker) ·
+[pass-tracker](https://github.com/chuanseng-ng/pass-tracker)
 
 ## 💻 Stack
 
