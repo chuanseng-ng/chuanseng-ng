@@ -5,7 +5,7 @@ Digital HDL designer in Singapore, building open-source AI tooling for chip desi
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/csng95)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cng043@e.ntu.edu.sg)
 [![HDL Tools](https://img.shields.io/badge/org-hdl--tools-181717?logo=github)](https://github.com/hdl-tools)
-<!-- Add once the site is live: [![Site](https://img.shields.io/badge/site-chuanseng--ng.github.io-2ea44f)](https://chuanseng-ng.github.io) -->
+[![Site](https://img.shields.io/badge/site-chuanseng--ng.github.io-2ea44f)](https://chuanseng-ng.github.io)
 
 ## 🔧 HDL Tools
 
