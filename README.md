@@ -24,18 +24,13 @@ I maintain [**hdl-tools**](https://github.com/hdl-tools), a set of open-source t
 ## 🧪 Hardware projects
 
 - [claude_verilog_test](https://github.com/chuanseng-ng/claude_verilog_test): Claude-assisted CPU + GPU-lite SoC design
-- [TetraMem_SystolicArray2x2](https://github.com/chuanseng-ng/TetraMem_SystolicArray2x2): 2x2 systolic array in SystemVerilog
-- [HDL_Projects](https://github.com/chuanseng-ng/HDL_Projects) and [uvm_learning](https://github.com/chuanseng-ng/uvm_learning): SystemVerilog and UVM practice
 - [Camouflage circuits FYP](https://github.com/chuanseng-ng/EE0040-Design-Automation-for-Camouflage-Circuits): logic gate camouflage and attack analysis (NTU EEE)
 
 ## 🛠️ Side projects
 
 [Finance_Track_Web](https://github.com/chuanseng-ng/Finance_Track_Web) ·
 [local-portfolio-tracker](https://github.com/chuanseng-ng/local-portfolio-tracker) ·
-[sg-toto](https://github.com/chuanseng-ng/sg-toto) ·
-[tcg-analyzer](https://github.com/chuanseng-ng/tcg-analyzer) ·
 [pass-tracker](https://github.com/chuanseng-ng/pass-tracker) ·
-[Sofle_Extended](https://github.com/chuanseng-ng/Sofle_Extended)
 
 ## 💻 Stack
 
